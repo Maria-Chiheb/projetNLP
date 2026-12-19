@@ -13,7 +13,7 @@ from collections import defaultdict
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-RAW = ROOT / "data" / "raw"
+RAW = ROOT.parent / "corpus"
 MIN_BOOKS = 25
 
 themes = {d.name: sorted(f.stem for f in d.glob("*.txt")) for d in sorted(RAW.iterdir()) if d.is_dir()}

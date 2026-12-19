@@ -12,7 +12,7 @@ Il n'y a VOLONTAIREMENT :
   - aucune autre transformation (ni ة -> ه, ni ى -> ي, ni suppression de mots d'une lettre :
     ce dernier filtre est fait a la vectorisation, comme le fait TfidfVectorizer chez l'etudiant 2).
 
-Entree  : data/raw/<theme>/<id>.txt   (un livre entier par fichier)
+Entree  : ../corpus/<theme>/<id>.txt   (un livre entier par fichier)
 Sortie  : data/processed/corpus.json  (liste de {"id", "theme", "text"}, text = tokens separes par des espaces)
 
 Usage (depuis la racine du projet) :  python src/preprocess.py
@@ -25,8 +25,8 @@ import nltk
 from nltk import RegexpTokenizer
 
 ROOT = Path(__file__).resolve().parents[1]
-RAW_DIR = ROOT / "data" / "raw"
-OUT_FILE = ROOT / "data" / "processed" / "corpus.json"
+RAW_DIR = ROOT.parent / "corpus"      # corpus commun a toute l'equipe
+OUT_FILE = ROOT / "processed" / "corpus.json"
 
 DIACRITICS = re.compile(r"[\u0617-\u061A\u064B-\u0652]")   # signes au-dessus / au-dessous des lettres
 TATWEEL = "\u0640"                                          # le « ـ » d'allongement

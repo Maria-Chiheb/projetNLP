@@ -22,7 +22,7 @@ import requests
 from bs4 import BeautifulSoup
 
 ROOT = Path(__file__).resolve().parents[1]
-RAW_DIR = ROOT / "data" / "raw"
+RAW_DIR = ROOT.parent / "corpus"
 BASE = "https://www.safahat.org"
 HEADERS = {"User-Agent": "Mozilla/5.0 (projet academique USTHB - NLP)"}
 
@@ -162,7 +162,7 @@ def scrape_theme(theme, n_target):
 def inspect(url):
     """TP1, tache 1 : sauvegarder le HTML pour analyser la structure des balises."""
     soup = get_soup(url)
-    path = ROOT / "data" / "inspect.html"
+    path = ROOT / "inspect.html"
     path.write_text(soup.prettify(), encoding="utf-8")
     print("HTML sauvegarde dans", path)
     print("Nb de <p> :", len(soup.find_all("p")))

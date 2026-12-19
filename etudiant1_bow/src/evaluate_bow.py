@@ -12,26 +12,28 @@ Meme protocole que les etudiants 2 et 3, avec le MEME code (classifieurs_communs
 
 Usage (depuis la racine du projet) :  python src/evaluate_bow.py
 Entree  : data/processed/corpus.json   (produit par preprocess.py)
-Sorties : data/split_train_test.csv, results/results_bow.csv, results/bow_confusion.json,
-          results/bow_details.json, results/figures/bow_comparison.png, bow_confusion.png
+Sorties : data/split_train_test.csv, resultats/results_bow.csv, resultats/bow_confusion.json,
+          resultats/bow_details.json, resultats/bow_comparison.png, bow_confusion.png
 """
 import json
 import os
+import sys
 
 import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 import numpy as np
 
+sys.path.append(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", ".."))   # classifieurs_communs.py est a la racine du depot
 from bow import bow_vectoriser_corpus, build_vocabulary, oov_rate, unseen_rate    # TP7
 from classifieurs_communs import (calculer_metriques, decouper_train_test,
                                   matrice_confusion, normaliser_l2, predire_5_classifieurs)
 
 RACINE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-CORPUS = os.path.join(RACINE, "data", "processed", "corpus.json")
-SPLIT = os.path.join(RACINE, "data", "split_train_test.csv")
-RESULTATS = os.path.join(RACINE, "results")
-FIGURES = os.path.join(RESULTATS, "figures")
+CORPUS = os.path.join(RACINE, "processed", "corpus.json")
+SPLIT = os.path.join(RACINE, "split_train_test.csv")
+RESULTATS = os.path.join(os.path.dirname(RACINE), "resultats")      # resultats/ a la racine du depot
+FIGURES = RESULTATS
 
 NB_MAX_MOTS = 5000    # meme taille de vocabulaire que le TF-IDF de l'etudiant 2
 

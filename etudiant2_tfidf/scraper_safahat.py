@@ -50,7 +50,7 @@ PAGE_PARAM = "page"
 # et corrige-le si les pages annexes ont un autre nom dans les EPUB.
 ANNEX_REGEX = re.compile(r"^0([._-]\d+)*$")
 
-OUT = Path("corpus")   # le dossier ou on enregistre tout
+OUT = Path("../corpus")   # le dossier ou on enregistre tout
 
 DELAY = 2.0            # pause (en secondes) entre deux requetes : on reste poli avec le site
 
@@ -312,7 +312,7 @@ def text_from_pdf(data: bytes) -> str:
 # 7) FONCTION PRINCIPALE : TELECHARGER TOUS LES LIVRES
 # ---------------------------------------------------------------------
 def download_all():
-    meta_path = OUT / "metadata.csv"
+    meta_path = OUT / "metadata_etudiant2.csv"
     rows = []                                          # lignes du futur metadata.csv
 
     for theme in CATEGORIES:

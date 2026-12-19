@@ -11,10 +11,10 @@ Thèmes de l'étudiant 1 : `detective.fiction` et `philosophy` (30 livres chacun
 | Étape | Commande | Résultat |
 |---|---|---|
 | 0 (facultatif) | `python src/scrape_hindawi.py --inspect https://www.safahat.org/books/16928272/1/` | vérifie la structure HTML |
-| 1. Collecte | `python src/scrape_hindawi.py --themes detective.fiction philosophy --n 30` | `data/raw/<theme>/*.txt` + `metadata.json` |
+| 1. Collecte | `python src/scrape_hindawi.py --themes detective.fiction philosophy --n 30` | `../corpus/<theme>/*.txt` + `metadata.json` |
 | 2. Vérification | `python src/check_corpus.py` | ≥ 25 livres par thème, aucun livre dans deux thèmes |
 | 3. Prétraitement | `python src/preprocess.py` | `data/processed/corpus.json` |
-| 4. Évaluation BoW | `python src/evaluate_bow.py` | `data/split_train_test.csv`, `results/results_bow.csv`, `results/figures/` |
+| 4. Évaluation BoW | `python src/evaluate_bow.py` | `data/split_train_test.csv`, `results/results_bow.csv`, `../resultats/` |
 
 Si la collecte s'interrompt, relancer la même commande : elle reprend où elle s'est arrêtée.
 
@@ -39,13 +39,13 @@ C'est un écart au TP7 (vocabulaire complet), justifié par le temps de calcul d
     src/bow.py                   BoW codé à la main : build_vocabulary, bow_vectoriser, bow_vectoriser_corpus (TP7)
     src/classifieurs_communs.py  découpage, 5 classifieurs et métriques codés à la main (code commun au groupe)
     src/evaluate_bow.py          évaluation du BoW + fichiers de résultats + graphiques du rapport
-    data/raw/                    corpus brut, un dossier par thème
+    ../corpus/                    corpus brut, un dossier par thème
     data/processed/              corpus prétraité (corpus.json)
     data/split_train_test.csv    découpage train/test (id, theme, ensemble)
     results/                     results_bow.csv (même format que results_tfidf.csv et results_word2vec.csv)
 
 ## 5. Fusion du corpus de l'équipe (évaluation finale)
-- 8 thèmes **distincts** au total, ≥ 25 livres chacun, tous dans un seul `data/raw/<theme>/`.
+- 8 thèmes **distincts** au total, ≥ 25 livres chacun, tous dans un seul `../corpus/<theme>/`.
 - Un seul `preprocess.py` et un seul découpage, **calculé une seule fois sur le corpus complet** (livres triés
   par thème puis par identifiant, comme dans `evaluate_bow.py`) : le découpage dépend de l'ordre des livres.
 - Lancer `python src/check_corpus.py` avant toute évaluation.

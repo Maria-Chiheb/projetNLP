@@ -1,0 +1,422 @@
+[
+  {
+    "theme": "science_fiction",
+    "fichier": "science_fiction_001.txt",
+    "id_livre": "94069172",
+    "titre": "رجل الساعة الآلي | إي في أودل | مؤسسة هنداوي",
+    "nb_mots": 35034
+  },
+  {
+    "theme": "science_fiction",
+    "fichier": "science_fiction_002.txt",
+    "id_livre": "61579394",
+    "titre": "سميولكرون-٣ | دانيال فرانسيس جالاوي | مؤسسة هنداوي",
+    "nb_mots": 48149
+  },
+  {
+    "theme": "science_fiction",
+    "fichier": "science_fiction_003.txt",
+    "id_livre": "40827425",
+    "titre": "صانع النجوم | أولاف ستيبلدون | مؤسسة هنداوي",
+    "nb_mots": 80293
+  },
+  {
+    "theme": "science_fiction",
+    "fichier": "science_fiction_004.txt",
+    "id_livre": "74859409",
+    "titre": "الزيارة المدهشة | هربرت جورج ويلز | مؤسسة هنداوي",
+    "nb_mots": 30475
+  },
+  {
+    "theme": "science_fiction",
+    "fichier": "science_fiction_005.txt",
+    "id_livre": "84062702",
+    "titre": "مهندسو الخيال | ياسر أبو الحسب | مؤسسة هنداوي",
+    "nb_mots": 8899
+  },
+  {
+    "theme": "science_fiction",
+    "fichier": "science_fiction_006.txt",
+    "id_livre": "42071582",
+    "titre": "هالو | توم مادوكس | مؤسسة هنداوي",
+    "nb_mots": 47446
+  },
+  {
+    "theme": "science_fiction",
+    "fichier": "science_fiction_007.txt",
+    "id_livre": "85849530",
+    "titre": "طعام الآلهة وكيف جاء إلى الأرض | هربرت جورج ويلز | مؤسسة هنداوي",
+    "nb_mots": 64395
+  },
+  {
+    "theme": "science_fiction",
+    "fichier": "science_fiction_008.txt",
+    "id_livre": "48157094",
+    "titre": "أبناء البشر | بي دي جيمس | مؤسسة هنداوي",
+    "nb_mots": 77428
+  },
+  {
+    "theme": "science_fiction",
+    "fichier": "science_fiction_009.txt",
+    "id_livre": "53742042",
+    "titre": "الطاعون القرمزي | جاك لندن | مؤسسة هنداوي",
+    "nb_mots": 17105
+  },
+  {
+    "theme": "science_fiction",
+    "fichier": "science_fiction_010.txt",
+    "id_livre": "25093936",
+    "titre": "حربنا مع إمارة موناكو | إدوارد بيدج ميتشل | مؤسسة هنداوي",
+    "nb_mots": 5316
+  },
+  {
+    "theme": "science_fiction",
+    "fichier": "science_fiction_011.txt",
+    "id_livre": "18352740",
+    "titre": "الرحلة الرهيبة للقارب «تود»‎‎ | إدوارد بيدج ميتشل | مؤسسة هنداوي",
+    "nb_mots": 3382
+  },
+  {
+    "theme": "science_fiction",
+    "fichier": "science_fiction_012.txt",
+    "id_livre": "58139737",
+    "titre": "تاكي بومب: برهان رياضي | إدوارد بيدج ميتشل | مؤسسة هنداوي",
+    "nb_mots": 5447
+  },
+  {
+    "theme": "science_fiction",
+    "fichier": "science_fiction_013.txt",
+    "id_livre": "13736816",
+    "titre": "قصة الأيام القادمة | هربرت جورج ويلز | مؤسسة هنداوي",
+    "nb_mots": 27378
+  },
+  {
+    "theme": "science_fiction",
+    "fichier": "science_fiction_014.txt",
+    "id_livre": "42941753",
+    "titre": "العالم الطريف | أولدس هكسلي | مؤسسة هنداوي",
+    "nb_mots": 54014
+  },
+  {
+    "theme": "science_fiction",
+    "fichier": "science_fiction_015.txt",
+    "id_livre": "17170975",
+    "titre": "سيد المولدات الكهربائية | هربرت جورج ويلز | مؤسسة هنداوي",
+    "nb_mots": 3023
+  },
+  {
+    "theme": "science_fiction",
+    "fichier": "science_fiction_016.txt",
+    "id_livre": "37259528",
+    "titre": "قصة الطوفان | إدوارد بيدج ميتشل | مؤسسة هنداوي",
+    "nb_mots": 2366
+  },
+  {
+    "theme": "science_fiction",
+    "fichier": "science_fiction_017.txt",
+    "id_livre": "19750531",
+    "titre": "فيلمَر | هربرت جورج ويلز | مؤسسة هنداوي",
+    "nb_mots": 6183
+  },
+  {
+    "theme": "science_fiction",
+    "fichier": "science_fiction_018.txt",
+    "id_livre": "16470718",
+    "titre": "كهف الاسبلرجلز | إدوارد بيدج ميتشل | مؤسسة هنداوي",
+    "nb_mots": 3744
+  },
+  {
+    "theme": "science_fiction",
+    "fichier": "science_fiction_019.txt",
+    "id_livre": "46970637",
+    "titre": "القِمْع | هربرت جورج ويلز | مؤسسة هنداوي",
+    "nb_mots": 3733
+  },
+  {
+    "theme": "science_fiction",
+    "fichier": "science_fiction_020.txt",
+    "id_livre": "27494684",
+    "titre": "كورو الرائع | إدوارد بيدج ميتشل | مؤسسة هنداوي",
+    "nb_mots": 2843
+  },
+  {
+    "theme": "science_fiction",
+    "fichier": "science_fiction_021.txt",
+    "id_livre": "86059471",
+    "titre": "دوارة الرياح الطائرة | إدوارد بيدج ميتشل | مؤسسة هنداوي",
+    "nb_mots": 2834
+  },
+  {
+    "theme": "science_fiction",
+    "fichier": "science_fiction_022.txt",
+    "id_livre": "30475042",
+    "titre": "شريد في مملكة السحر | كوري دوكتورو | مؤسسة هنداوي",
+    "nb_mots": 40532
+  },
+  {
+    "theme": "science_fiction",
+    "fichier": "science_fiction_023.txt",
+    "id_livre": "72586268",
+    "titre": "حقائق قضية راتكليف | إدوارد بيدج ميتشل | مؤسسة هنداوي",
+    "nb_mots": 2933
+  },
+  {
+    "theme": "science_fiction",
+    "fichier": "science_fiction_024.txt",
+    "id_livre": "83625319",
+    "titre": "الرحلة الأخيرة للسفينة «يهوذا الإسخريوطي» | إدوارد بيدج ميتشل | مؤسسة هنداوي",
+    "nb_mots": 2067
+  },
+  {
+    "theme": "science_fiction",
+    "fichier": "science_fiction_025.txt",
+    "id_livre": "59393029",
+    "titre": "نوع نادر من الأشباح | إدوارد بيدج ميتشل | مؤسسة هنداوي",
+    "nb_mots": 2846
+  },
+  {
+    "theme": "science_fiction",
+    "fichier": "science_fiction_026.txt",
+    "id_livre": "85175195",
+    "titre": "تحت مِبضَع الجراح | هربرت جورج ويلز | مؤسسة هنداوي",
+    "nb_mots": 4578
+  },
+  {
+    "theme": "science_fiction",
+    "fichier": "science_fiction_027.txt",
+    "id_livre": "48592739",
+    "titre": "العودة من العالم الآخر: قصة غريبة: تطبيق عملي لتجسد الأرواح | إدوارد بيدج ميتشل | مؤسسة هنداوي",
+    "nb_mots": 1767
+  },
+  {
+    "theme": "science_fiction",
+    "fichier": "science_fiction_028.txt",
+    "id_livre": "80583686",
+    "titre": "القَلَنسوَة الأُرجوانية | هربرت جورج ويلز | مؤسسة هنداوي",
+    "nb_mots": 3906
+  },
+  {
+    "theme": "science_fiction",
+    "fichier": "science_fiction_029.txt",
+    "id_livre": "35028686",
+    "titre": "جنازة الشيطان | إدوارد بيدج ميتشل | مؤسسة هنداوي",
+    "nb_mots": 1436
+  },
+  {
+    "theme": "science_fiction",
+    "fichier": "science_fiction_030.txt",
+    "id_livre": "74138503",
+    "titre": "الفأر الشيطاني | إدوارد بيدج ميتشل | مؤسسة هنداوي",
+    "nb_mots": 2557
+  },
+  {
+    "theme": "psychologie",
+    "fichier": "psychologie_001.txt",
+    "id_livre": "17130572",
+    "titre": "علم النفس التحليلي | كارل يونج | مؤسسة هنداوي",
+    "nb_mots": 51335
+  },
+  {
+    "theme": "psychologie",
+    "fichier": "psychologie_002.txt",
+    "id_livre": "92808280",
+    "titre": "الدماغ المُبتكِر: الخيال والتفكير المجرد في علم الأعصاب | مين جونج | مؤسسة هنداوي",
+    "nb_mots": 11167
+  },
+  {
+    "theme": "psychologie",
+    "fichier": "psychologie_003.txt",
+    "id_livre": "40750282",
+    "titre": "الاقتصاد السلوكي: مقدمة قصيرة جدًّا | ميشيل باديلي | مؤسسة هنداوي",
+    "nb_mots": 31077
+  },
+  {
+    "theme": "psychologie",
+    "fichier": "psychologie_004.txt",
+    "id_livre": "94950392",
+    "titre": "الانفعال: مقدمة قصيرة جدًّا | ديلان إيفانز | مؤسسة هنداوي",
+    "nb_mots": 23855
+  },
+  {
+    "theme": "psychologie",
+    "fichier": "psychologie_005.txt",
+    "id_livre": "13973702",
+    "titre": "التفكير والاستدلال: مقدمة قصيرة جدًّا | جوناثان إيفانز | مؤسسة هنداوي",
+    "nb_mots": 26901
+  },
+  {
+    "theme": "psychologie",
+    "fichier": "psychologie_006.txt",
+    "id_livre": "75082524",
+    "titre": "جاك لاكان وإغواء التحليل النفسي | صفحات",
+    "nb_mots": 8260
+  },
+  {
+    "theme": "psychologie",
+    "fichier": "psychologie_007.txt",
+    "id_livre": "93618375",
+    "titre": "كيف تقرأ لاكان | سلافوي جيجيك | مؤسسة هنداوي",
+    "nb_mots": 21491
+  },
+  {
+    "theme": "psychologie",
+    "fichier": "psychologie_008.txt",
+    "id_livre": "29536846",
+    "titre": "دور اللاشعور ومعنى علم النفس للإنسان الحديث | كارل يونج | مؤسسة هنداوي",
+    "nb_mots": 29625
+  },
+  {
+    "theme": "psychologie",
+    "fichier": "psychologie_009.txt",
+    "id_livre": "46270384",
+    "titre": "جغرافية الفكر: كيف يفكر الغربيون والآسيويون على نحو مختلف … ولماذا؟ | ريتشارد إي نيسبت | مؤسسة هنداوي",
+    "nb_mots": 39758
+  },
+  {
+    "theme": "psychologie",
+    "fichier": "psychologie_010.txt",
+    "id_livre": "81419090",
+    "titre": "علم النفس الإكلينيكي: مقدمة قصيرة جدًّا | سوزان لويلين وكيتي آفيس فان دورن | مؤسسة هنداوي",
+    "nb_mots": 30692
+  },
+  {
+    "theme": "psychologie",
+    "fichier": "psychologie_011.txt",
+    "id_livre": "48252420",
+    "titre": "العلاج المعرفي والاضطرابات الانفعالية | آرون بيك | مؤسسة هنداوي",
+    "nb_mots": 33993
+  },
+  {
+    "theme": "psychologie",
+    "fichier": "psychologie_012.txt",
+    "id_livre": "48261814",
+    "titre": "عُسر القراءة: ‏مقدمة قصيرة جدًّا‏ | مارجريت جيه سنولينج | مؤسسة هنداوي",
+    "nb_mots": 21629
+  },
+  {
+    "theme": "psychologie",
+    "fichier": "psychologie_013.txt",
+    "id_livre": "70318358",
+    "titre": "العقلانية: تعريفها وأسباب ندرتها وأهميتها | ستيفن بينكر | مؤسسة هنداوي",
+    "nb_mots": 38951
+  },
+  {
+    "theme": "psychologie",
+    "fichier": "psychologie_014.txt",
+    "id_livre": "49462528",
+    "titre": "العقل الواعي | زولتان توري | مؤسسة هنداوي",
+    "nb_mots": 23771
+  },
+  {
+    "theme": "psychologie",
+    "fichier": "psychologie_015.txt",
+    "id_livre": "90507469",
+    "titre": "الرؤى السلوكية | مايكل هالزوورث وإلزبِث كيركمان | مؤسسة هنداوي",
+    "nb_mots": 16962
+  },
+  {
+    "theme": "psychologie",
+    "fichier": "psychologie_016.txt",
+    "id_livre": "61535725",
+    "titre": "نماذج العقل: كيف شكلت الفيزياء والهندسة والرياضيات فهمنا للدماغ | جريس لينزي | مؤسسة هنداوي",
+    "nb_mots": 72701
+  },
+  {
+    "theme": "psychologie",
+    "fichier": "psychologie_017.txt",
+    "id_livre": "75246202",
+    "titre": "السعادة | تيم لوماس | مؤسسة هنداوي",
+    "nb_mots": 17033
+  },
+  {
+    "theme": "psychologie",
+    "fichier": "psychologie_018.txt",
+    "id_livre": "63608185",
+    "titre": "علم النفس التحليلي عند كارل جوستاف يونج: دراسة ومعجم | محمد عناني | مؤسسة هنداوي",
+    "nb_mots": 10986
+  },
+  {
+    "theme": "psychologie",
+    "fichier": "psychologie_019.txt",
+    "id_livre": "71724150",
+    "titre": "لماذا نحب؟: طبيعة الحب وكيمياؤه | هيلين فيشر | مؤسسة هنداوي",
+    "nb_mots": 28230
+  },
+  {
+    "theme": "psychologie",
+    "fichier": "psychologie_020.txt",
+    "id_livre": "63041695",
+    "titre": "العلاج السلوكي المعرفي: مقدمة قصيرة جدًّا | فريدا مكمانوس | مؤسسة هنداوي",
+    "nb_mots": 22303
+  },
+  {
+    "theme": "psychologie",
+    "fichier": "psychologie_021.txt",
+    "id_livre": "25361736",
+    "titre": "القلق: مقدمة قصيرة جدًّا | دانيال فريمان وجيسون فريمان | مؤسسة هنداوي",
+    "nb_mots": 26359
+  },
+  {
+    "theme": "psychologie",
+    "fichier": "psychologie_022.txt",
+    "id_livre": "83841857",
+    "titre": "النسيان | أحمد فؤاد الأهواني | مؤسسة هنداوي",
+    "nb_mots": 16026
+  },
+  {
+    "theme": "psychologie",
+    "fichier": "psychologie_023.txt",
+    "id_livre": "58640396",
+    "titre": "الحب والكراهية | أحمد فؤاد الأهواني | مؤسسة هنداوي",
+    "nb_mots": 13219
+  },
+  {
+    "theme": "psychologie",
+    "fichier": "psychologie_024.txt",
+    "id_livre": "59039161",
+    "titre": "الأحكام: قيمة أن يُساء فهمك | زياد مرار | مؤسسة هنداوي",
+    "nb_mots": 32969
+  },
+  {
+    "theme": "psychologie",
+    "fichier": "psychologie_025.txt",
+    "id_livre": "51483529",
+    "titre": "التحول الإيجابي: تحكم في طريقة تفكيرك وانعم بالسعادة والصحة والعمر المديد | كاثرين إيه ساندرسون | مؤسسة هنداوي",
+    "nb_mots": 27138
+  },
+  {
+    "theme": "psychologie",
+    "fichier": "psychologie_026.txt",
+    "id_livre": "93917075",
+    "titre": "البُعد النفسي في الشعر الفصيح والعامي: قراءة في الظواهر والأسباب | وعد عباس | مؤسسة هنداوي",
+    "nb_mots": 13860
+  },
+  {
+    "theme": "psychologie",
+    "fichier": "psychologie_027.txt",
+    "id_livre": "75075250",
+    "titre": "الوعي: دليل موجز للُّغز الجوهري للعقل | آناكا هاريس | مؤسسة هنداوي",
+    "nb_mots": 7120
+  },
+  {
+    "theme": "psychologie",
+    "fichier": "psychologie_028.txt",
+    "id_livre": "31738493",
+    "titre": "عين العقل | أوليفر ساكس | مؤسسة هنداوي",
+    "nb_mots": 43842
+  },
+  {
+    "theme": "psychologie",
+    "fichier": "psychologie_029.txt",
+    "id_livre": "57951828",
+    "titre": "عقول مُتشكِّكة: لماذا نُصدِّق نظريات المؤامرة | روب براذرتون | مؤسسة هنداوي",
+    "nb_mots": 72216
+  },
+  {
+    "theme": "psychologie",
+    "fichier": "psychologie_030.txt",
+    "id_livre": "29382427",
+    "titre": "شفاء: رحلة في علم سيطرة العقل على الجسد | جو مارشانت | مؤسسة هنداوي",
+    "nb_mots": 54606
+  }
+]

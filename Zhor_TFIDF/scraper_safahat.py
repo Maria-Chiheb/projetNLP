@@ -1,31 +1,3 @@
-"""
-=====================================================================
- SCRAPER SAFAHAT (Fondation Hindawi)  -  Mini-projet NLP, Etudiant 2
-=====================================================================
-
-BUT DU FICHIER
-    Telecharger automatiquement des livres arabes depuis safahat.org
-    et les ranger dans des dossiers, un dossier par theme.
-
-LA LOGIQUE EN 3 PHRASES
-    1) Pour chaque theme, on ouvre la page de la categorie et on note
-       les liens des livres (fonction collect_links).
-    2) Pour chaque lien, on ouvre la page du livre et on cherche le
-       bouton de telechargement EPUB ou PDF (fonction find_file_links).
-    3) On telecharge le fichier, on en extrait le texte et on l'enregistre
-       dans un .txt (fonction download_all).
-
-COMMENT L'UTILISER
-    Depuis le notebook :   import scraper_safahat as sc
-                           sc.collect_links()
-                           sc.download_all()
-    (Tu n'as pas besoin de lancer ce fichier toi-meme.)
-
-SORTIE
-    corpus/<theme>/<id>.txt     le texte brut de chaque livre
-    corpus/links_<theme>.csv    la liste des liens trouves (etape 1)
-    corpus/metadata.csv         id, theme, titre, lien, format
-"""
 
 # ---------------------------------------------------------------------
 # 1) LES OUTILS (bibliotheques) QU'ON UTILISE
@@ -70,6 +42,13 @@ BOOK_URL_REGEX = re.compile(r"/books/\d+/?$")
 # ATTENTION : sur ton essai, la page 2 n'a donne AUCUN nouveau livre, donc le site
 # utilise probablement un autre systeme de pagination. Voir la fonction find_pagination().
 PAGE_PARAM = "page"
+
+# Pages ANNEXES a ignorer dans un EPUB (sources, glossaire, introduction...).
+# Protocole commun du groupe : on garde seulement le CORPS du livre.
+# On compare le nom du fichier (sans dossier ni extension) a ce motif : "0", "0.1", "0.2", "0_1"...
+# ATTENTION : ce motif est une hypothese. Verifie-le avec inspect_epub(<lien d'un livre>)
+# et corrige-le si les pages annexes ont un autre nom dans les EPUB.
+ANNEX_REGEX = re.compile(r"^0([._-]\d+)*$")
 
 OUT = Path("corpus")   # le dossier ou on enregistre tout
 
@@ -279,16 +258,47 @@ def find_file_links(book_url):
     return title, epub, pdf
 
 
-def text_from_epub(data: bytes) -> str:
-    """Extrait le texte d'un EPUB. Un EPUB est un zip qui contient des pages web (.xhtml)."""
+def _is_annex(path_in_zip):
+    """Vrai si ce fichier de l'EPUB est une page annexe (nom du type 0, 0.1, 0.2...)."""
+    base = path_in_zip.rsplit("/", 1)[-1]          # nom du fichier sans le dossier
+    stem = base.rsplit(".", 1)[0] if "." in base else base   # sans la derniere extension
+    # cas particulier : "0.1.xhtml" -> stem = "0.1" (on ne retire que la derniere extension)
+    return bool(ANNEX_REGEX.match(stem))
+
+
+def text_from_epub(data: bytes, skipped=None) -> str:
+    """Extrait le texte du CORPS d'un EPUB (les pages annexes sont ignorees).
+    Si on passe une liste `skipped`, on y ajoute les noms des fichiers ignores."""
     parts = []
     with zipfile.ZipFile(io.BytesIO(data)) as z:      # ouvre le zip depuis la memoire
-        # liste des pages web du livre, triees (donc dans l'ordre des chapitres)
         names = sorted(n for n in z.namelist() if n.lower().endswith((".xhtml", ".html", ".htm")))
         for n in names:
+            if _is_annex(n):                           # page annexe : on la saute
+                if skipped is not None:
+                    skipped.append(n)
+                continue
             soup = BeautifulSoup(z.read(n), "html.parser")
             parts.append(soup.get_text(separator="\n"))   # garde le texte, enleve les balises
     return "\n".join(parts)                            # colle tous les chapitres ensemble
+
+
+def inspect_epub(book_url):
+    """Aide : liste les fichiers de l'EPUB d'un livre et indique lesquels sont consideres
+    comme annexes. Sert a verifier/corriger ANNEX_REGEX."""
+    title, epub, pdf = find_file_links(book_url)
+    if not epub:
+        print("Pas d'EPUB pour ce livre.")
+        return
+    r = get(epub)
+    if r is None:
+        print("Telechargement impossible.")
+        return
+    with zipfile.ZipFile(io.BytesIO(r.content)) as z:
+        for n in sorted(z.namelist()):
+            if n.lower().endswith((".xhtml", ".html", ".htm")):
+                nb_mots = len(BeautifulSoup(z.read(n), "html.parser").get_text().split())
+                marque = "ANNEXE (ignoree)" if _is_annex(n) else "corps"
+                print(f"{marque:18s} {nb_mots:7d} mots  {n}")
 
 
 def text_from_pdf(data: bytes) -> str:
@@ -348,7 +358,10 @@ def download_all():
                 continue
 
             try:
-                text = text_from_epub(r.content) if fmt == "epub" else text_from_pdf(r.content)
+                annexes = []                               # pages annexes ignorees (EPUB seulement)
+                text = text_from_epub(r.content, annexes) if fmt == "epub" else text_from_pdf(r.content)
+                if annexes:
+                    print(f"    [info] {len(annexes)} page(s) annexe(s) ignoree(s) : {annexes}")
             except Exception as e:                     # fichier illisible
                 print(f"    [skip] extraction echouee ({e}) : {url}")
                 skips["extraction echouee"] += 1

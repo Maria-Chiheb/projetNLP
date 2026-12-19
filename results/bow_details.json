@@ -1,0 +1,8 @@
+{
+  "vocab_size": 5000,
+  "max_features": 5000,
+  "oov_rate": 0.4379509818846095,
+  "unseen_rate": 0.07553090272492008,
+  "n_train": 40,
+  "n_test": 20
+}

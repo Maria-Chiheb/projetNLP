@@ -1,0 +1,58 @@
+{
+  "labels": [
+    "detective.fiction",
+    "philosophy"
+  ],
+  "matrices": {
+    "SVM": [
+      [
+        10,
+        0
+      ],
+      [
+        0,
+        10
+      ]
+    ],
+    "Arbre de décision": [
+      [
+        6,
+        4
+      ],
+      [
+        0,
+        10
+      ]
+    ],
+    "Forêt aléatoire": [
+      [
+        8,
+        2
+      ],
+      [
+        0,
+        10
+      ]
+    ],
+    "KNN": [
+      [
+        6,
+        4
+      ],
+      [
+        0,
+        10
+      ]
+    ],
+    "Régression logistique": [
+      [
+        10,
+        0
+      ],
+      [
+        0,
+        10
+      ]
+    ]
+  }
+}

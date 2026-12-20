@@ -1,6 +1,6 @@
 representation,modele,accuracy,precision,recall,f1
-N-grammes (repli OOV),SVM,0.9474,0.95,0.95,0.9474
-N-grammes (repli OOV),Arbre de décision,0.8947,0.9091,0.9,0.8944
-N-grammes (repli OOV),Forêt aléatoire,0.9474,0.95,0.95,0.9474
-N-grammes (repli OOV),KNN,1.0,1.0,1.0,1.0
-N-grammes (repli OOV),Régression logistique,0.8947,0.9091,0.9,0.8944
+N-grammes (repli OOV),SVM,0.8816,0.8913,0.8861,0.8837
+N-grammes (repli OOV),Arbre de décision,0.5789,0.5632,0.5851,0.5632
+N-grammes (repli OOV),Forêt aléatoire,0.8421,0.8652,0.8441,0.8441
+N-grammes (repli OOV),KNN,0.75,0.7966,0.7535,0.7325
+N-grammes (repli OOV),Régression logistique,0.8158,0.8359,0.8142,0.8132

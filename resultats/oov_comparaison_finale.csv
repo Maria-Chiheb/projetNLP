@@ -1,0 +1,5 @@
+representation,part_mots_test_hors_vocabulaire_pourcent
+BoW,46.2
+TF-IDF,46.2
+Word2Vec,9.25
+Repli OOV,0.04

@@ -1,0 +1,21 @@
+representation,modele,accuracy,precision,recall,f1
+BoW,SVM,0.8553,0.8603,0.858,0.8555
+BoW,Arbre de décision,0.6842,0.7393,0.6882,0.6915
+BoW,Forêt aléatoire,0.8553,0.8667,0.8625,0.8571
+BoW,KNN,0.7368,0.8133,0.7472,0.7237
+BoW,Régression logistique,0.8553,0.8617,0.858,0.8557
+TF-IDF,SVM,0.8158,0.8383,0.8142,0.8163
+TF-IDF,Arbre de décision,0.6842,0.7273,0.6941,0.6777
+TF-IDF,Forêt aléatoire,0.8684,0.8864,0.8722,0.8674
+TF-IDF,KNN,0.7368,0.7284,0.7347,0.7271
+TF-IDF,Régression logistique,0.8026,0.8278,0.8017,0.8027
+Word2Vec,SVM,0.6579,0.7256,0.6736,0.6327
+Word2Vec,Arbre de décision,0.6447,0.6829,0.6493,0.6509
+Word2Vec,Forêt aléatoire,0.8026,0.8045,0.8049,0.8009
+Word2Vec,KNN,0.75,0.7801,0.7521,0.7528
+Word2Vec,Régression logistique,0.6974,0.6663,0.6847,0.6573
+Repli OOV,SVM,0.8816,0.8913,0.8861,0.8837
+Repli OOV,Arbre de décision,0.5789,0.5632,0.5851,0.5632
+Repli OOV,Forêt aléatoire,0.8421,0.8652,0.8441,0.8441
+Repli OOV,KNN,0.75,0.7966,0.7535,0.7325
+Repli OOV,Régression logistique,0.8158,0.8359,0.8142,0.8132

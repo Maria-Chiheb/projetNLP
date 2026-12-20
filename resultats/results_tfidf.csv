@@ -1,6 +1,6 @@
 representation,modele,accuracy,precision,recall,f1
-TF-IDF,SVM,0.8026,0.8119,0.8017,0.8035
+TF-IDF,SVM,0.8158,0.8383,0.8142,0.8163
 TF-IDF,Arbre de décision,0.6842,0.7273,0.6941,0.6777
-TF-IDF,Forêt aléatoire,0.8158,0.8286,0.8208,0.8185
+TF-IDF,Forêt aléatoire,0.8684,0.8864,0.8722,0.8674
 TF-IDF,KNN,0.7368,0.7284,0.7347,0.7271
 TF-IDF,Régression logistique,0.8026,0.8278,0.8017,0.8027

@@ -1,6 +1,6 @@
 representation,modele,accuracy,precision,recall,f1
-BoW,SVM,1.0,1.0,1.0,1.0
-BoW,Arbre de décision,0.9,0.9167,0.9,0.899
-BoW,Forêt aléatoire,1.0,1.0,1.0,1.0
-BoW,KNN,1.0,1.0,1.0,1.0
-BoW,Régression logistique,1.0,1.0,1.0,1.0
+BoW,SVM,0.8553,0.8603,0.858,0.8555
+BoW,Arbre de décision,0.6842,0.7393,0.6882,0.6915
+BoW,Forêt aléatoire,0.8553,0.8667,0.8625,0.8571
+BoW,KNN,0.7368,0.8133,0.7472,0.7237
+BoW,Régression logistique,0.8553,0.8617,0.858,0.8557

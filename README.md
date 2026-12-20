@@ -29,7 +29,7 @@ etudiant2_tfidf/          notebook projet_tfidf.ipynb + scraper_safahat.py
 etudiant3_word2vec/       notebook Etudiant3_word2vec.ipynb (collecte incluse)
 etudiant4_ngrammes/       collecte_etudiant4.ipynb (collecte) + etudiant4_repli_oov.ipynb (représentation)
 resultats/                CSV et graphiques de chaque représentation
-interface/                application de consultation du corpus et des résultats
+interface/                application de consultation du corpus et des résultats  /  interface : index.html (à ouvrir dans le navigateur) + generer_donnees.py
 rapport/                  rapport PDF
 ```
 
@@ -44,6 +44,9 @@ rapport/                  rapport PDF
 ## Installation
     pip install -r requirements.txt
     python -c "import nltk; nltk.download('stopwords')"
+    «Interface » :
+                  python interface/generer_donnees.py
+                  puis ouvrir interface/index.html dans le navigateur
 
 ## Relancer le travail de chaque étudiant
 - **Étudiant 1** (depuis `etudiant1_bow/`) :

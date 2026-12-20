@@ -22,7 +22,7 @@ aléatoire, KNN, régression logistique) pour classer des livres arabes par thè
 README.md
 requirements.txt
 classifieurs_communs.py   code commun aux 4 : découpage, 5 classifieurs, métriques (écrits à la main)
-classifieurs_communs.py   refait passer les 4 représentations par le même protocole sur les 233 livres
+comparaison_finale.ipynb   refait passer les 4 représentations par le même protocole sur les 233 livres
 corpus/                   les thèmes dans un seul dossier : corpus/<theme>/<livre>.txt + fichiers de métadonnées
 etudiant1_bow/            scripts src/ (collecte, vérification, prétraitement, BoW, évaluation)
 etudiant2_tfidf/          notebook projet_tfidf.ipynb + scraper_safahat.py

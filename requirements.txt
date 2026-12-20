@@ -4,3 +4,4 @@ nltk
 numpy
 matplotlib
 gensim
+streamlit

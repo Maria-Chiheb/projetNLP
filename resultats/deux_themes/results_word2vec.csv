@@ -1,0 +1,6 @@
+representation,modele,accuracy,precision,recall,f1
+word2vec,SVM,1.0,1.0,1.0,1.0
+word2vec,Arbre de décision,0.95,0.9545,0.95,0.9499
+word2vec,Forêt aléatoire,0.95,0.9545,0.95,0.9499
+word2vec,KNN,1.0,1.0,1.0,1.0
+word2vec,Régression logistique,1.0,1.0,1.0,1.0

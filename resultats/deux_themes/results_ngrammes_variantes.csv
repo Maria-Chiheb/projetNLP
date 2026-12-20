@@ -1,0 +1,21 @@
+representation,modele,accuracy,precision,recall,f1
+Mots-TFIDF (témoin),SVM,0.9474,0.95,0.95,0.9474
+Mots-TFIDF (témoin),Arbre de décision,0.8947,0.9091,0.9,0.8944
+Mots-TFIDF (témoin),Forêt aléatoire,0.9474,0.95,0.95,0.9474
+Mots-TFIDF (témoin),KNN,0.9474,0.95,0.95,0.9474
+Mots-TFIDF (témoin),Régression logistique,0.8947,0.9091,0.9,0.8944
+Ngrammes seuls,SVM,0.9474,0.95,0.95,0.9474
+Ngrammes seuls,Arbre de décision,0.9474,0.95,0.95,0.9474
+Ngrammes seuls,Forêt aléatoire,0.9474,0.95,0.95,0.9474
+Ngrammes seuls,KNN,0.9474,0.95,0.95,0.9474
+Ngrammes seuls,Régression logistique,0.9474,0.95,0.95,0.9474
+Hybride mots+ngrammes,SVM,0.9474,0.95,0.95,0.9474
+Hybride mots+ngrammes,Arbre de décision,0.8947,0.9091,0.9,0.8944
+Hybride mots+ngrammes,Forêt aléatoire,0.9474,0.95,0.95,0.9474
+Hybride mots+ngrammes,KNN,1.0,1.0,1.0,1.0
+Hybride mots+ngrammes,Régression logistique,0.9474,0.95,0.95,0.9474
+Repli OOV (proposée),SVM,0.9474,0.95,0.95,0.9474
+Repli OOV (proposée),Arbre de décision,0.8947,0.9091,0.9,0.8944
+Repli OOV (proposée),Forêt aléatoire,0.9474,0.95,0.95,0.9474
+Repli OOV (proposée),KNN,1.0,1.0,1.0,1.0
+Repli OOV (proposée),Régression logistique,0.8947,0.9091,0.9,0.8944
